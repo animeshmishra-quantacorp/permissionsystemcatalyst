@@ -8,6 +8,7 @@ Work product for reviewing and improving [sis.us](https://www.sis.us) (Security 
 |------|---------|
 | [docs/sis-us-website-audit.md](docs/sis-us-website-audit.md) | Full audit findings (P0–P2) |
 | [docs/sis-us-fix-checklist.md](docs/sis-us-fix-checklist.md) | Actionable Framer fix checklist |
+| [docs/sis-us-security-hardening.md](docs/sis-us-security-hardening.md) | Defensive hardening, safe self-checks, and authorized-pentest rules of engagement |
 | [site/](site/) | Reference static site demonstrating corrected UX/SEO patterns |
 
 ## Quick start (reference site)
